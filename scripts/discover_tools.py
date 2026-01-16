@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+code -d ../extra/lab2_mcp_agent.txt mcp_agent_v2.py#!/usr/bin/env python3
 """
 discover_tools.py
 ────────────────────────────────────────────────────────────────────
